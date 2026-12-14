@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+.venv/
+resultados/01_registros.json
+resultados/02_processos_2026.json
